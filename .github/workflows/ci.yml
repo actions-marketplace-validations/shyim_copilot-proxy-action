@@ -23,7 +23,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Validate workflows with jactionlint
-        uses: jdx/jactionlint@72c00452809bcca05b8bc12acdcf15dd7a9c1c5e # v2.6.0
+        uses: jdx/jactionlint@a802612e0846e690cda57bfdd3113b53cf4683a2 # v2.7.2
         with:
           strict-exit: 'true'
           online: 'false'
